@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+authors:
+  - family-names: "Vorobeva"
+    given-names: "Anna"
+    orcid: "https://orcid.org/0009-0002-3510-7601"
+title: "Hexagonal Grid Residual Analysis and Model Evaluation for COVID-19 Incidence"
+version: "1.0.0"
+license: "MIT"
+repository-code: "https://github.com/AnnaSPbU/covid-hex-evaluation"
+type: software
+date-released: 2026-04-23
+keywords:
+  - epidemiology
+  - spatial-analysis
+  - model-evaluation
+  - hexagonal-grids
+  - covid-19
+  - python
